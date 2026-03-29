@@ -4,4 +4,4 @@ Install one or more companion modules for art, tags, and names.
 
 ## Community Packs
 
-You can submit your content pack by [creating a ticket](https://github.com/cosmosaurs/hero-box/issues). Please provide link to pack details, so that our team can check it. If pack is free, also provide installation link. For premium packs provide your contact it in the ticket description, so that our team could contact you to assess the contents.
+> You can submit your content pack by [creating a ticket](https://github.com/cosmosaurs/hero-box/issues). Please provide link to pack details, so that our team can check it. If pack is free, also provide installation link. For premium packs provide your contact it in the ticket description, so that our team could contact you to assess the contents.
