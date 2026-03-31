@@ -4,7 +4,7 @@ Hero in a Box helps you create and place NPCs quickly in Foundry VTT by combinin
 - name generation,
 - and reusable data sources.
 
-https://github.com/user-attachments/assets/34e28d1d-28d3-43fa-9727-7424b2d7147c
+https://github.com/user-attachments/assets/d17351ea-8917-4ab1-833e-33951213db2d
 
 ---
 
@@ -114,7 +114,7 @@ When an actor is generated in **Random (Unlinked)** mode, token placement trigge
 
 This is ideal for quickly filling scenes with varied NPCs while reusing one generated actor template.
 
-https://github.com/user-attachments/assets/efd99a16-b1d0-4aff-b394-5461079a0e00
+https://github.com/user-attachments/assets/ae29b916-849e-435d-a02e-596ba00d4dee
 
 ---
 
