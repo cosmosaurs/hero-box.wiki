@@ -33,9 +33,9 @@ You can also build your own data packs/journals and use them as data sources.
 ## 2) Before You Start (Quick Setup)
 
 1. Install and enable Hero in a Box.
-2. Open **Module Settings -> Hero in a Box**.
-3. Configure **Data Sources** (compendiums and/or journals).
-4. Optionally install one or more content pack modules from the [Content Packs](https://github.com/cosmosaurs/hero-box/wiki/Content-Packs) page.
+2. Press **P** key or open **Configure Settings -> Hero in a Box -> Open Data Manager**.
+3. Configure **Data Sources** (compendiums and/or journals) by clicking on gear icon in top right corner of Data Manager.
+4. Optionally install one or more content pack modules from the Content Packs page.
 
 If no sources are configured, generation and Data Manager content will be empty.
 
@@ -84,8 +84,6 @@ Available groups:
 - You can leave many filters open/broad for variety.
 - Narrow filters to control consistency in generated NPC groups.
 
-<!-- TODO: IMAGE PLACEHOLDER - By Tags tab with several filters selected -->
-
 ### Selection Mode: Pick Image
 Use this mode when you want exact visual control.
 
@@ -95,7 +93,6 @@ Use this mode when you want exact visual control.
 4. You can remove individual entries or clear all.
 
 <!-- TODO: IMAGE PLACEHOLDER - Pick Image mode with selected image list -->
-<!-- TODO: VIDEO PLACEHOLDER - 20-40s demo selecting images and generating -->
 
 ### Token Mode behavior
 - **Random (Unlinked):**
@@ -116,7 +113,6 @@ When an actor is generated in **Random (Unlinked)** mode, token placement trigge
 
 This is ideal for quickly filling scenes with varied NPCs while reusing one generated actor template.
 
-<!-- TODO: IMAGE PLACEHOLDER - Scene showing multiple tokens from same random actor with different looks -->
 <!-- TODO: VIDEO PLACEHOLDER - 15-30s demo: drag same actor to scene 3-4 times and show variation -->
 
 ---
@@ -154,7 +150,6 @@ If you placed a random token and like the exact result, you can save that instan
 This is useful for promoting a random encounter NPC into a recurring character.
 
 <!-- TODO: IMAGE PLACEHOLDER - Token config with Freeze to Actor button -->
-<!-- TODO: VIDEO PLACEHOLDER - 20-30s demo: place random token -> freeze -> open new actor -->
 
 ---
 
@@ -236,7 +231,6 @@ Recommended workflow:
 3. Put your world journal higher in priority if you want overrides.
 
 <!-- TODO: IMAGE PLACEHOLDER - Data Sources window with ordered list -->
-<!-- TODO: VIDEO PLACEHOLDER - 30-45s demo adding source + scanning journals -->
 
 ---
 
@@ -253,11 +247,13 @@ Visible settings:
 - **Data Manager**
   - Opens Data Manager window.
 
+There are also internal saved values (like collapsed UI sections and name slider defaults) managed automatically.
+
 <!-- TODO: IMAGE PLACEHOLDER - Module settings entries for Hero in a Box -->
 
 ---
 
-## 12) Troubleshooting
+## 11) Troubleshooting
 
 ### "No images found" during generation
 - Confirm at least one source is enabled.
@@ -286,4 +282,3 @@ Yes. Create your own journal-based data and add it as a source.
 
 **Do I need to rebuild actors after changing Data Manager content?**  
 Not always. Existing actors keep their saved state, but new generation rolls will use updated data.
-
