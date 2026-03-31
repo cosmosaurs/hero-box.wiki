@@ -4,6 +4,8 @@ Hero in a Box helps you create and place NPCs quickly in Foundry VTT by combinin
 - name generation,
 - and reusable data sources.
 
+https://github.com/user-attachments/assets/34e28d1d-28d3-43fa-9727-7424b2d7147c
+
 ---
 
 ## 1) Overview
@@ -24,8 +26,6 @@ Use companion packs for ready content:
 - **Content Packs list:** [Hero in a Box - Content Packs](https://github.com/cosmosaurs/hero-box/wiki/Content-Packs)
 
 You can also build your own data packs/journals and use them as data sources.
-
-https://github.com/user-attachments/assets/34e28d1d-28d3-43fa-9727-7424b2d7147c
 
 <img width="100%" height="auto" alt="1-overview" src="https://github.com/user-attachments/assets/2f77546a-f230-4521-a898-3ce827140fa5" />
 
