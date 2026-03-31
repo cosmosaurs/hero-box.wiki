@@ -65,7 +65,7 @@ The window includes:
   - **Fixed (Linked)**
 - **Source Actor** drop zone (optional actor template for stats/items)
 
-<img width="100%" height="auto" alt="3-1-actor-create-window" src="https://github.com/user-attachments/assets/dc7ee92b-41e9-4fc9-9078-c60f9ba3a137" />
+<img width="600px" height="auto" alt="3-1-actor-create-window" src="https://github.com/user-attachments/assets/dc7ee92b-41e9-4fc9-9078-c60f9ba3a137" />
 
 ### Selection Mode: By Tags
 Use this mode when you want filtered random results.
@@ -93,7 +93,7 @@ Use this mode when you want exact visual control.
 3. If multiple are selected, one is chosen randomly on generation.
 4. You can remove individual entries or clear all.
 
-<img width="100%" height="auto" alt="3-2-pick-images" src="https://github.com/user-attachments/assets/819d4b39-bfdc-4334-81bc-9b635ea7ab70" />
+<img width="600px" height="auto" alt="3-2-pick-images" src="https://github.com/user-attachments/assets/819d4b39-bfdc-4334-81bc-9b635ea7ab70" />
 
 ### Token Mode behavior
 - **Random (Unlinked):**
@@ -133,9 +133,9 @@ Use this when you want to:
 - change tags/images without rebuilding from scratch,
 - tune naming behavior for future placements.
 
-<img width="100%" height="auto" alt="5-update-button" src="https://github.com/user-attachments/assets/342393f2-bb89-4342-8b76-d46e93cd9dc9" />
+<img width="600px" height="auto" alt="5-update-button" src="https://github.com/user-attachments/assets/342393f2-bb89-4342-8b76-d46e93cd9dc9" />
 
-<img width="100%" height="auto" alt="5-update-window" src="https://github.com/user-attachments/assets/f28eac64-485a-481a-9a6b-b18e5d9b76e0" />
+<img width="600px" height="auto" alt="5-update-window" src="https://github.com/user-attachments/assets/f28eac64-485a-481a-9a6b-b18e5d9b76e0" />
 
 ---
 
@@ -151,7 +151,7 @@ If you placed a random token and like the exact result, you can save that instan
 
 This is useful for promoting a random encounter NPC into a recurring character.
 
-<img width="100%" height="auto" alt="6-freeze" src="https://github.com/user-attachments/assets/e5736ae2-43b6-45c4-86ea-6e1ed5482e27" />
+<img width="600px" height="auto" alt="6-freeze" src="https://github.com/user-attachments/assets/e5736ae2-43b6-45c4-86ea-6e1ed5482e27" />
 
 ---
 
@@ -250,7 +250,7 @@ Visible settings:
 
 There are also internal saved values (like collapsed UI sections and name slider defaults) managed automatically.
 
-<img width="100%" height="auto" alt="9-settings" src="https://github.com/user-attachments/assets/04b08e90-d735-4924-9900-ff0197a08280" />
+<img width="600px" height="auto" alt="9-settings" src="https://github.com/user-attachments/assets/04b08e90-d735-4924-9900-ff0197a08280" />
 
 ---
 
