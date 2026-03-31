@@ -210,7 +210,7 @@ Core actions:
 Important:
 - Some built-in/system tags are not editable.
 
-<img width="1166" height="938" alt="7-tags-tab" src="https://github.com/user-attachments/assets/54ad7e4a-5baf-437d-a8e9-3ffa86eb1d8b" />
+<img width="100%" height="auto" alt="7-tags-tab" src="https://github.com/user-attachments/assets/54ad7e4a-5baf-437d-a8e9-3ffa86eb1d8b" />
 
 ---
 
