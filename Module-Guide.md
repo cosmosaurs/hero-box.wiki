@@ -53,7 +53,7 @@ Hero in a Box adds a dice button to the standard **Create Actor** dialog.
 2. Click **Hero in a Box** (dice button) in the actor creation dialog.
 3. The Hero in a Box configuration window opens.
 
-<img width="100%" max-width="600px" height="auto" alt="3-0-actor-create" src="https://github.com/user-attachments/assets/207729b5-4d8e-4e71-b3ec-3c701aab7830" />
+<img width="600px" height="auto" alt="3-0-actor-create" src="https://github.com/user-attachments/assets/207729b5-4d8e-4e71-b3ec-3c701aab7830" />
 
 ### Generation window: main sections
 The window includes:
