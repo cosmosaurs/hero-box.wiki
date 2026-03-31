@@ -1,5 +1,3 @@
-# Hero in a Box - Module Guide
-
 Hero in a Box helps you create and place NPCs quickly in Foundry VTT by combining:
 - image selection (token + portrait),
 - tag-based filtering,
