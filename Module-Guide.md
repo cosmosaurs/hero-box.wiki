@@ -243,8 +243,6 @@ Visible settings:
 - **Developer Mode**
   - Enables debug logs.
   - Shows hidden compendiums for advanced workflows.
-- **Data Sources**
-  - Opens source configuration.
 - **Data Manager**
   - Opens Data Manager window.
 
