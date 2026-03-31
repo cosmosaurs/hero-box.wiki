@@ -40,7 +40,7 @@ https://github.com/user-attachments/assets/34e28d1d-28d3-43fa-9727-7424b2d7147c
 
 If no sources are configured, generation and Data Manager content will be empty.
 
-<img width="1853" height="921" alt="2-settings" src="https://github.com/user-attachments/assets/940b5d59-09aa-438b-a98f-3ad55d07dd21" />
+<img width="100%" height="auto" alt="2-settings" src="https://github.com/user-attachments/assets/940b5d59-09aa-438b-a98f-3ad55d07dd21" />
 
 ---
 
