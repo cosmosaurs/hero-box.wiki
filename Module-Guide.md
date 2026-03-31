@@ -17,7 +17,13 @@ Hero in a Box helps you create and place NPCs quickly in Foundry VTT by combinin
 - Includes a Data Manager for images, names, and tags.
 
 ### What this module does not do
-- It does **not** ship with built-in portrait/token libraries for every setting.
+- It does **not** ship with
+
+https://github.com/user-attachments/assets/34e28d1d-28d3-43fa-9727-7424b2d7147c
+
+<img width="2549" height="1163" alt="1-overview" src="https://github.com/user-attachments/assets/2f77546a-f230-4521-a898-3ce827140fa5" />
+<img width="1853" height="921" alt="2-settings" src="https://github.com/user-attachments/assets/940b5d59-09aa-438b-a98f-3ad55d07dd21" />
+ built-in portrait/token libraries for every setting.
 - It does **not** include complete ready-made tag and name datasets by default.
 
 Use companion packs for ready content:
