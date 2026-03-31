@@ -27,7 +27,7 @@ You can also build your own data packs/journals and use them as data sources.
 
 https://github.com/user-attachments/assets/34e28d1d-28d3-43fa-9727-7424b2d7147c
 
-<img width="2549" height="1163" alt="1-overview" src="https://github.com/user-attachments/assets/2f77546a-f230-4521-a898-3ce827140fa5" />
+<img width="100%" height="auto" alt="1-overview" src="https://github.com/user-attachments/assets/2f77546a-f230-4521-a898-3ce827140fa5" />
 
 ---
 
@@ -53,7 +53,7 @@ Hero in a Box adds a dice button to the standard **Create Actor** dialog.
 2. Click **Hero in a Box** (dice button) in the actor creation dialog.
 3. The Hero in a Box configuration window opens.
 
-<!-- TODO: IMAGE PLACEHOLDER - Create Actor dialog with Hero in a Box button highlighted -->
+<img width="100%" height="auto" alt="3-0-actor-create" src="https://github.com/user-attachments/assets/207729b5-4d8e-4e71-b3ec-3c701aab7830" />
 
 ### Generation window: main sections
 The window includes:
@@ -65,7 +65,7 @@ The window includes:
   - **Fixed (Linked)**
 - **Source Actor** drop zone (optional actor template for stats/items)
 
-<!-- TODO: IMAGE PLACEHOLDER - Actor generation window full view -->
+<img width="100%" height="auto" alt="3-1-actor-create-window" src="https://github.com/user-attachments/assets/dc7ee92b-41e9-4fc9-9078-c60f9ba3a137" />
 
 ### Selection Mode: By Tags
 Use this mode when you want filtered random results.
@@ -93,7 +93,7 @@ Use this mode when you want exact visual control.
 3. If multiple are selected, one is chosen randomly on generation.
 4. You can remove individual entries or clear all.
 
-<!-- TODO: IMAGE PLACEHOLDER - Pick Image mode with selected image list -->
+<img width="100%" height="auto" alt="3-2-pick-images" src="https://github.com/user-attachments/assets/819d4b39-bfdc-4334-81bc-9b635ea7ab70" />
 
 ### Token Mode behavior
 - **Random (Unlinked):**
@@ -114,7 +114,7 @@ When an actor is generated in **Random (Unlinked)** mode, token placement trigge
 
 This is ideal for quickly filling scenes with varied NPCs while reusing one generated actor template.
 
-<!-- TODO: VIDEO PLACEHOLDER - 15-30s demo: drag same actor to scene 3-4 times and show variation -->
+https://github.com/user-attachments/assets/efd99a16-b1d0-4aff-b394-5461079a0e00
 
 ---
 
@@ -133,8 +133,9 @@ Use this when you want to:
 - change tags/images without rebuilding from scratch,
 - tune naming behavior for future placements.
 
-<!-- TODO: IMAGE PLACEHOLDER - Actor sheet header button for Hero in a Box Config -->
-<!-- TODO: IMAGE PLACEHOLDER - Edit mode window showing Update Actor -->
+<img width="100%" height="auto" alt="5-update-button" src="https://github.com/user-attachments/assets/342393f2-bb89-4342-8b76-d46e93cd9dc9" />
+
+<img width="100%" height="auto" alt="5-update-window" src="https://github.com/user-attachments/assets/f28eac64-485a-481a-9a6b-b18e5d9b76e0" />
 
 ---
 
@@ -150,7 +151,7 @@ If you placed a random token and like the exact result, you can save that instan
 
 This is useful for promoting a random encounter NPC into a recurring character.
 
-<!-- TODO: IMAGE PLACEHOLDER - Token config with Freeze to Actor button -->
+<img width="100%" height="auto" alt="6-freeze" src="https://github.com/user-attachments/assets/e5736ae2-43b6-45c4-86ea-6e1ed5482e27" />
 
 ---
 
@@ -167,7 +168,7 @@ Data Manager is the main workspace for content operations (images, names, tags).
 - **Names**
 - **Tags**
 
-<!-- TODO: IMAGE PLACEHOLDER - Data Manager opened on Images tab -->
+<img width="100%" height="auto" alt="7-data-manager-img" src="https://github.com/user-attachments/assets/6ac75890-3630-46ab-ae6d-c911115e83eb" />
 
 ### Images tab
 Use it to manage visual assets and batch operations.
@@ -185,9 +186,6 @@ Core actions:
 
 Tag editing includes predefined groups plus custom tags.
 
-<!-- TODO: IMAGE PLACEHOLDER - Images tab controls and toolbar actions -->
-<!-- TODO: VIDEO PLACEHOLDER - 30-60s demo importing folder and editing tags -->
-
 ### Names tab
 Use it to define and test name generation datasets.
 
@@ -197,7 +195,9 @@ Core actions:
 - Add language/localization entries.
 - Test generation directly from tags.
 
-<!-- TODO: IMAGE PLACEHOLDER - Names tab with name set entries -->
+<img width="100%" height="auto" alt="7-names-tab" src="https://github.com/user-attachments/assets/bd5b2372-deb1-4ea3-ba29-eb1247a1f423" />
+
+<img width="100%" height="auto" alt="7-names-tab-edit" src="https://github.com/user-attachments/assets/63a450f6-c663-4169-85c5-2b77837595e2" />
 
 ### Tags tab
 Use it to manage tag dictionary entries.
@@ -210,7 +210,7 @@ Core actions:
 Important:
 - Some built-in/system tags are not editable.
 
-<!-- TODO: IMAGE PLACEHOLDER - Tags tab with categories and edit buttons -->
+<img width="1166" height="938" alt="7-tags-tab" src="https://github.com/user-attachments/assets/54ad7e4a-5baf-437d-a8e9-3ffa86eb1d8b" />
 
 ---
 
@@ -231,7 +231,7 @@ Recommended workflow:
 2. Add companion content packs as separate sources.
 3. Put your world journal higher in priority if you want overrides.
 
-<!-- TODO: IMAGE PLACEHOLDER - Data Sources window with ordered list -->
+<img width="100%" height="auto" alt="8-data-sources" src="https://github.com/user-attachments/assets/619e3379-f96b-4cb3-8165-14eb8306677c" />
 
 ---
 
@@ -250,11 +250,11 @@ Visible settings:
 
 There are also internal saved values (like collapsed UI sections and name slider defaults) managed automatically.
 
-<!-- TODO: IMAGE PLACEHOLDER - Module settings entries for Hero in a Box -->
+<img width="100%" height="auto" alt="9-settings" src="https://github.com/user-attachments/assets/04b08e90-d735-4924-9900-ff0197a08280" />
 
 ---
 
-## 11) Troubleshooting
+## 10) Troubleshooting
 
 ### "No images found" during generation
 - Confirm at least one source is enabled.
@@ -273,7 +273,7 @@ There are also internal saved values (like collapsed UI sections and name slider
 
 ---
 
-## 12) FAQ
+## 11) FAQ
 
 **Can players generate actors?**  
 Depends on your Foundry permissions and control exposure. Core management actions are usually GM-oriented.
