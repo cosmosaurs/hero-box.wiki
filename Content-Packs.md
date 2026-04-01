@@ -1,7 +1,7 @@
 Install one or more companion modules for art, tags, and names.
 
 ## Content Packs by Cosmosaurs
-- [Orcs](https://boosty.to/cosmosaurs/posts/207f6bba-84ce-471d-a7ec-6810439c2a13?share=post_link)
+- Orcs: [Patreon](https://www.patreon.com/posts/hero-in-box-orcs-154496156?utm_medium=clipboard_copy&utm_source=copyLink&utm_campaign=postshare_creator&utm_content=join_link) | [Boosty](https://boosty.to/cosmosaurs/posts/207f6bba-84ce-471d-a7ec-6810439c2a13?share=post_link)
 
 ## Community Packs
 
